@@ -1,6 +1,7 @@
 # Current Items and Functions:
 
 ### Grass Item:
+- Drops from Grass and Tall Grass blocks.
 - Craft into Grass String.
 
 ### Dry Grass:
@@ -13,9 +14,11 @@
 - Nothing.
 
 ### Petals:
+- Drops from Flower blocks.
 - Nothing.
 
 ### Leaves:
+- Drops from Leaf blocks.
 - Nothing.
 
 ### Stone Item:
@@ -28,6 +31,7 @@
 - Nothing.
 
 ### Ingots:
+- Turn steel into armor and tools.
 - Nothing
 
 ## Tools & Armor:
@@ -36,3 +40,11 @@
 - Crafted with 1 Stick, 1 Stone Shard and 1 Grass String.
 - Mining Level 1 (Stone pick level)
 - Low durability (~13)
+
+### Steel Tools:
+- Equivalent to Diamond Tools.
+- Crafted with Steel Ingots.
+
+### Steel Armor:
+- Equivalent to Diamond Armor.
+- Crafted with Steel Ingots.
