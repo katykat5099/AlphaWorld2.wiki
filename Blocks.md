@@ -15,3 +15,7 @@
 ### Tungsten Ore:
 - Generates rarely anywhere.
 - drops Raw Tungsten.
+
+### Platinum Ore:
+- Generates extremely rarely anywhere.
+- drops Raw Platinum.
